@@ -1,0 +1,8 @@
+{
+  "name": "Project BlueHarvest",
+  "description": "A high-fidelity platform for Bangladesh's sustainable seaweed economy, bridging global investment with local coastal labor through a tri-nodal workforce model.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
